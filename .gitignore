@@ -1,0 +1,9 @@
+*.bin
+*.raw
+*.gdi
+*.cue
+*.iso
+*.cdi
+*.chd
+*.afs
+__pycache__/
